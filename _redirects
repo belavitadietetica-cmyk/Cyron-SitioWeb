@@ -1,0 +1,22 @@
+# (11/12) El sitio del sistema se mudó a https://cyron.com.ar/sistema.
+# Todo lo de acá manda a su página nueva con un 301, así Google pasa lo ganado a cyron.com.ar
+# y quien llegue por un link viejo cae en el lugar correcto. El «!» fuerza la regla aunque el archivo exista.
+
+# La verificación de Google se queda, para poder pedir el cambio de dirección en Search Console.
+/google11ba769ca83aceda.html  /google11ba769ca83aceda.html  200
+
+/blog                                              https://cyron.com.ar/blog  301!
+/blog.html                                         https://cyron.com.ar/blog  301!
+/facturacion-electronica-arca-en-el-mostrador      https://cyron.com.ar/blog/facturacion-electronica-arca-en-el-mostrador  301!
+/facturacion-electronica-arca-en-el-mostrador.html https://cyron.com.ar/blog/facturacion-electronica-arca-en-el-mostrador  301!
+/punto-de-equilibrio-cuanto-vender                 https://cyron.com.ar/blog/punto-de-equilibrio-cuanto-vender  301!
+/punto-de-equilibrio-cuanto-vender.html            https://cyron.com.ar/blog/punto-de-equilibrio-cuanto-vender  301!
+/como-calcular-margen-de-ganancia                  https://cyron.com.ar/blog/como-calcular-margen-de-ganancia  301!
+/como-calcular-margen-de-ganancia.html             https://cyron.com.ar/blog/como-calcular-margen-de-ganancia  301!
+/control-de-stock-comercio                         https://cyron.com.ar/blog/control-de-stock-comercio  301!
+/control-de-stock-comercio.html                    https://cyron.com.ar/blog/control-de-stock-comercio  301!
+/mercaderia-que-no-rota-plata-dormida              https://cyron.com.ar/blog/mercaderia-que-no-rota-plata-dormida  301!
+/mercaderia-que-no-rota-plata-dormida.html         https://cyron.com.ar/blog/mercaderia-que-no-rota-plata-dormida  301!
+
+# Todo lo demás, a la página del sistema.
+/*                                                 https://cyron.com.ar/sistema  301!
